@@ -1,0 +1,31 @@
+/* Line icons on a 24x24 grid, drawn with the current text colour. */
+const ICONS = {
+  check: '<path d="m4.500 12.500 5 5 10-11"/>',
+  close: '<path d="M6 6l12 12M18 6 6 18"/>',
+  left: '<path d="m14.500 5-7 7 7 7"/>',
+  right: '<path d="m9.500 5 7 7-7 7"/>',
+  refresh: '<path d="M20 12a8 8 0 1 1-2.500-5.800M20 4v5h-5"/>',
+  play: '<path d="M7 4.500 19.500 12 7 19.500Z"/>',
+  alert: '<path d="M12 5v9M12 18.500v.5"/>',
+  minus: '<path d="M5 12h14"/>',
+  cycle: '<circle cx="5.5" cy="16" r="3.8"/><circle cx="18.500" cy="16" r="3.8"/><path d="M5.5 16 9.500 9h6l3 7M9.500 9l3 7 3-7M8 6.500h3M15.500 9l-1-3h2.500"/>',
+  tennis: '<circle cx="12" cy="12" r="9"/><path d="M5.600 5.800c4.200 3.400 4.200 9 0 12.400M18.400 5.800c-4.200 3.400-4.200 9 0 12.400"/>',
+  calisthenics: '<path d="M3 9v6M6.500 6.500v11M17.500 6.500v11M21 9v6M6.500 12h11"/>',
+  yoga: '<circle cx="12" cy="5" r="2.200"/><path d="M12 8.500v6M5 11.500l7-2 7 2M4 19.500l8-5 8 5M7.500 19.500h9"/>',
+  meditation: '<path d="M12 5c3 3 3 8 0 12-3-4-3-9 0-12ZM12 17C8 17 4 14.500 3.500 10c4 0 7 2.500 8.500 7ZM12 17c4 0 8-2.500 8.500-7-4 0-7 2.500-8.500 7ZM6 20.500h12"/>',
+  other: '<path d="M12 5v14M5 12h14"/>',
+  work: '<rect x="3" y="8" width="18" height="12" rx="2"/><path d="M8.500 8V5h7v3M3 13h18"/>',
+  social: '<circle cx="8.500" cy="8" r="3"/><circle cx="17" cy="9.500" r="2.300"/><path d="M3 20c0-8 11-8 11 0M15 15c3.500-1.500 6 .5 6 4"/>',
+  busy: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/>',
+  planner: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8.500 10v11M15.500 10v11"/>',
+  today: '<circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2.500M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300 7 7M17 17l1.700 1.700M5.300 18.700 7 17M17 7l1.700-1.700"/>',
+  progress: '<path d="M4 20V13M10 20V9M16 20v-5M22 20V4M2 20h21"/>',
+  settings: '<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.700"/><circle cx="8" cy="17" r="2.700"/>',
+  sun: '<circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2.500M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300 7 7M17 17l1.700 1.700M5.300 18.700 7 17M17 7l1.700-1.700"/>',
+  moon: '<path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500Z"/>',
+  flame: '<path d="M12 21c-4 0-6.500-2.600-6.500-6 0-4.500 5-6.500 5-12 4 2.500 8 7 8 12 0 3.400-2.500 6-6.500 6Zm0 0c-4-2-1-6 .5-8 1.500 2 4 6-.5 8Z"/>',
+  star: '<path d="m12 3 2.700 5.700 6.300.8-4.600 4.300 1.200 6.200-5.600-3.100L6.400 20l1.2-6.200L3 9.500l6.300-.8Z"/>',
+  target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+  peak: '<path d="m2 20 7-13 4 7 3-4 6 10Z"/>'
+};
+const icon = name => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${ICONS[name] || ICONS.other}</svg>`;
